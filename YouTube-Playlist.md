@@ -1,0 +1,1 @@
+Music Overlay can automatically play a video from a YouTube playlist.
